@@ -1,2 +1,2 @@
 # wdd130-Jansson
-Repository for Gretas site
+Discover Sweden - A travel website exploring Sweden's destinations and culture.
