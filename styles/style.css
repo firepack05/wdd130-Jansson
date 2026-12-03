@@ -63,21 +63,40 @@ nav a:hover {
 /* Hero section */
 
 .hero {
-    min-height: 500px;
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
-        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee")
-        center/cover;
+    padding: 55px 8%;
+    background-color: #FAF9F6;
+}
+
+.hero-home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-home img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.page-hero {
+    min-height: 300px;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: white;
-    padding: 40px 20px;
+    color: #344D40;
 }
 
 .hero-content {
     max-width: 750px;
+}
+
+.hero-home .hero-content {
+    max-width: none;
 }
 
 .hero h1 {
@@ -130,7 +149,7 @@ nav a:hover {
 
 .card-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
     margin-top: 35px;
 }
@@ -143,8 +162,9 @@ nav a:hover {
 }
 
 .card img {
+    display: block;
     width: 100%;
-    height: 220px;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
 }
 
@@ -160,7 +180,22 @@ nav a:hover {
 
 .seasons {
     padding: 65px 8%;
-    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.seasons img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.season-content h2 {
+    margin-bottom: 15px;
 }
 
 .season-container {
@@ -187,7 +222,7 @@ nav a:hover {
 
 .destination-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
     margin: 30px auto;
     max-width: 900px;
@@ -195,9 +230,28 @@ nav a:hover {
 
 .destination {
     background-color: #FAF9F6;
-    padding: 35px 20px;
     border-radius: 10px;
-    border-left: 5px solid #6F91A6;
+    overflow: hidden;
+    padding-bottom: 25px;
+}
+
+.destination img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.destination h3 {
+    margin: 15px 20px 8px;
+}
+
+.destination p {
+    padding: 0 20px;
+}
+
+.destination .button {
+    margin-left: 20px;
 }
 
 /* Culture */
@@ -233,6 +287,15 @@ footer {
 
     .hero h1 {
         font-size: 2.2rem;
+    }
+
+    .hero-home,
+    .seasons {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-home {
+        gap: 30px;
     }
 
     .card-container {
