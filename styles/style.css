@@ -44,6 +44,12 @@ header {
     font-weight: bold;
 }
 
+.logoM img {
+    display: block;
+    width: 120px;
+    height: auto;
+}
+
 nav {
     display: flex;
     gap: 25px;
