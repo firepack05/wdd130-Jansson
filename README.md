@@ -1,20 +1,21 @@
-# wdd130-Jansson.
+# wdd130-Jansson
+
 # Discover Sweden
 
 A travel website introducing visitors to Sweden's beautiful destinations, culture, and traditions.
 
 ## Website Pages
 
-- Home: Introduction to Sweden.
-- Places to Visit: Popular destinations throughout Sweden.
-- Culture & Traditions: Swedish customs, celebrations, and food.
+- **Home:** Introduction to Sweden.
+- **Places to Visit:** Popular destinations throughout Sweden.
+- **Culture & Traditions:** Swedish customs, celebrations, and food.
 
 ## Development Team
 
-- Lead Developer: Kyle Mason
-- Client: Greta
-- Junior Developer: Greta
-- Junior Developer: Anthony
+- **Lead Developer:** Kyle Mason
+- **Client:** Greta
+- **Junior Developer:** Greta
+- **Junior Developer:** Anthony
 
 ## Technologies
 
@@ -25,4 +26,4 @@ A travel website introducing visitors to Sweden's beautiful destinations, cultur
 
 ## Website
 
-[(https://firepack05.github.io/wdd130-Jansson/)](url)
+[Visit Discover Sweden](https://firepack05.github.io/wdd130-Jansson/)
