@@ -1,5 +1,8 @@
 
-/* Google Fonts and general settings */
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+/* General Settings */
 
 * {
     margin: 0;
@@ -14,6 +17,11 @@ body {
     line-height: 1.6;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 h1, h2, h3 {
     font-family: 'Lora', serif;
 }
@@ -23,7 +31,7 @@ h2 {
     margin-bottom: 20px;
 }
 
-/* Header and navigation */
+/* Header */
 
 header {
     background-color: #344D40;
@@ -50,6 +58,8 @@ header {
     height: auto;
 }
 
+/* Navigation */
+
 nav {
     display: flex;
     gap: 25px;
@@ -66,7 +76,7 @@ nav a:hover {
     color: #A9B8A1;
 }
 
-/* Hero section */
+/* Hero */
 
 .hero {
     padding: 55px 8%;
@@ -75,7 +85,7 @@ nav a:hover {
 
 .hero-home {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
     gap: 45px;
 }
@@ -186,10 +196,7 @@ nav a:hover {
 
 .seasons {
     padding: 65px 8%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 35px;
+    display: block;
 }
 
 .seasons img {
@@ -200,13 +207,18 @@ nav a:hover {
     border-radius: 10px;
 }
 
+.seasons h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
 .season-content h2 {
     margin-bottom: 15px;
 }
 
 .season-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
     margin-top: 30px;
 }
@@ -278,12 +290,13 @@ footer {
     padding: 30px;
 }
 
-/* Mobile layout */
+/* Mobile Layout */
 
 @media screen and (max-width: 700px) {
 
     header {
         flex-direction: column;
+        text-align: center;
     }
 
     nav {
@@ -295,12 +308,8 @@ footer {
         font-size: 2.2rem;
     }
 
-    .hero-home,
-    .seasons {
-        grid-template-columns: 1fr;
-    }
-
     .hero-home {
+        grid-template-columns: 1fr;
         gap: 30px;
     }
 
@@ -309,10 +318,21 @@ footer {
     }
 
     .season-container {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .destination-container {
         grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 420px) {
+
+    .season-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 1.9rem;
     }
 }
